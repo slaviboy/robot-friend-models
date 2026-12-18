@@ -1,0 +1,15 @@
+Robot Friend model mirror
+
+The release files of this repository are unmodified copies of the following works, each licensed under the
+Apache License, Version 2.0 (see LICENSE).
+
+Qwen3-0.6B_dynamic_wi4b32_afp32.litertlm
+  Qwen3-0.6B, by the Qwen team, Alibaba Cloud. https://huggingface.co/Qwen/Qwen3-0.6B
+  LiteRT-LM conversion by litert-community. https://huggingface.co/litert-community/Qwen3-0.6B
+  Copied from revision 8d42ab5f1db14cad987fac57aeb17d070f9e180d.
+
+vosk-model-small-en-us-0.15.zip
+  Vosk small English (US) model 0.15, by Alpha Cephei. https://alphacephei.com/vosk/models
+
+blaze_face_short_range.tflite
+  BlazeFace (short range) face detector, by Google (MediaPipe). https://ai.google.dev/edge/mediapipe/solutions/vision/face_detector
